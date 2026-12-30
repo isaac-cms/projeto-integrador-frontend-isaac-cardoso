@@ -112,7 +112,6 @@ Cada item da Seção 2 do documento de requisitos e onde ele foi atendido. As li
 ## 👤 Autor
 
 - **Nome:** Isaac Cardoso
-- **RGM:** 47531568
 - **Curso:** Análise e Desenvolvimento de Sistemas (2º período)
 
 ## 🌱 Sobre o EcoTrip
