@@ -112,7 +112,7 @@ Cada item da Seção 2 do documento de requisitos e onde ele foi atendido. As li
 ## 👤 Autor
 
 - **Nome:** Isaac Cardoso
-- **Curso:** Análise e Desenvolvimento de Sistemas (2º período)
+- **Curso:** Análise e Desenvolvimento de Sistemas (atualmente no 3º período)
 
 ## 🌱 Sobre o EcoTrip
 
